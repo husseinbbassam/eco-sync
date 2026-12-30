@@ -231,7 +231,7 @@ dotnet test
 ### Database Migrations
 ```bash
 cd src/Modules/Catalog/Infrastructure/EcoSync.Modules.Catalog.Infrastructure
-dotnet ef migrations add InitialCreate --context CatalogDbContext
+dotnet ef migrations add <MigrationName> --context CatalogDbContext
 dotnet ef database update --context CatalogDbContext
 ```
 
